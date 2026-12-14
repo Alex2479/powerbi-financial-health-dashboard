@@ -1,7 +1,7 @@
 # Financial Health Dashboard (Power BI)
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Measures-0078D4?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-19%20Measures-0078D4?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge)
 
 An interactive 4-page **Financial Health Dashboard** designed for Small and Medium Enterprises (SMEs) to monitor core financial statements, track profitability and budget variance, and forecast future performance over a 3-year historical period (2024–2026) with 12-month projections into 2027.
@@ -44,19 +44,25 @@ Account-level **Budget vs. Actual** variance tracking alongside a dual-axis quar
 
 ## Data Model & Technical Architecture
 
-* **Tables:** Star-schema structure built from `General_Ledger` (fact table), `Chart_of_Accounts` (dimension table), and a dedicated `Date` table.
-* **DAX Measures Table:** Centralized calculation layer covering:
-  * *Income Statement & Profitability:* `Total Revenue`, `Total COGS`, `Gross Profit`, `Gross Margin %`, `Operating Expense`, `Net Profit`, `Net Profit Margin %`, `Net Profit YoY %`
+* **Tables:** Star-schema structure built from `General_Ledger` and `Budget` (fact tables), `Chart_of_Accounts` (dimension table), and a dedicated `Date` table.
+* **DAX Measures Table:** Centralized calculation layer covering 19 custom measures:
+  * *Income Statement & Profitability:* `Actual IS`, `Total Revenue`, `Total COGS`, `Gross Profit`, `Gross Margin %`, `Operating Expenses`, `Net Profit`, `Net Profit Margin %`, `Net Profit YoY %`
   * *Balance Sheet & Cash Flow:* `BS Cumulative`, `Total Assets`, `Total Liabilities`, `Total Equity`, `Current Ratio`, `Net Cash Flow`, `Ending Cash`
   * *Budgeting:* `Total Budget`, `Budget Variance`, `Budget Variance %`
 * **Interactive Features:** Cross-page synced `Year` slicers, hierarchical matrix drill-downs, dynamic tooltips, and native Analytics Pane forecasting.
-* **Full DAX Documentation:** View all 19 measures in [DAX_Measures.md](DAX_Measures.md).
+* **Full DAX Documentation:** View all 19 measures and formulas in [DAX_Measures.md](DAX_Measures.md).
+
 ---
 
 ## Repository Structure
 
 ```text
-├── assets/         # High-resolution screenshots of all 4 dashboard pages
-├── dashboard/      # Power BI Desktop file (.pbix) and static report export (.pdf)
-├── data/           # Source dataset / schema documentation
-└── README.md       # Project documentation and financial insights
+├── assets/             # High-resolution screenshots of all 4 dashboard pages
+├── dashboard/          # Power BI Desktop file (.pbix) and static report export (.pdf)
+├── data/               # Source Excel dataset
+├── DAX_Measures.md     # Complete documentation of all 19 DAX measures
+└── README.md           # Project documentation and financial insights
+```
+
+---
+
