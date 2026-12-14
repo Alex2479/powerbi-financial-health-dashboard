@@ -51,6 +51,7 @@ Account-level **Budget vs. Actual** variance tracking alongside a dual-axis quar
   * *Budgeting:* `Total Budget`, `Budget Variance`, `Budget Variance %`
 * **Interactive Features:** Cross-page synced `Year` slicers, hierarchical matrix drill-downs, dynamic tooltips, and native Analytics Pane forecasting.
 
+Full DAX Documentation: View all 19 measures in [DAX_Measures.md]
 ---
 
 ## Repository Structure
