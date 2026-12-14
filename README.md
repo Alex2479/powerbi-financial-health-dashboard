@@ -50,7 +50,7 @@ Account-level **Budget vs. Actual** variance tracking alongside a dual-axis quar
   * *Balance Sheet & Cash Flow:* `BS Cumulative`, `Total Assets`, `Total Liabilities`, `Total Equity`, `Current Ratio`, `Net Cash Flow`, `Ending Cash`
   * *Budgeting:* `Total Budget`, `Budget Variance`, `Budget Variance %`
 * **Interactive Features:** Cross-page synced `Year` slicers, hierarchical matrix drill-downs, dynamic tooltips, and native Analytics Pane forecasting.
-Full DAX Documentation: View all 19 measures in [DAX_Measures.md]
+* **Full DAX Documentation:** View all 19 measures in [DAX_Measures.md](DAX_Measures.md).
 ---
 
 ## Repository Structure
